@@ -37,13 +37,11 @@ Claude
 ChatGPT
 Gemini
 🛠️ Projects
-🚀 Featured Projects
-1. CivicAI
-AI-Powered Smart Citizen & Governance Platform.
+### 1. [CivicAI](https://github.com/abdu21officl/CivicAI)
+AI-Powered Smart Citizen Services System.
 
-2. AgriVision
+### 2. [AgriVision](https://github.com/abdu21officl/AgriVision)
 AI-Powered Smart Agriculture Web Application.
-
 🎯 Career Goal
 To grow as an AI Developer by building innovative applications, improving technical skills, and contributing to real-world software projects.
 
